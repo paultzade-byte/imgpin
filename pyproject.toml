@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imgpin"
+version = "0.1.0"
+description = "Pin an image to your X11 desktop: above all windows, or below them"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=9.1"]
+
+[project.scripts]
+imgpin = "imgpin.cli:main"
+
+[tool.setuptools]
+packages = ["imgpin"]
